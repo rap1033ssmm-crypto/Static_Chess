@@ -1,8 +1,8 @@
-# Static Chess - Architecture Documentation
+# The Famo-Legacy OmniSphere Chess Arena - Architecture Documentation
 
 ## Overview
 
-Static Chess is a pure vanilla implementation of chess using HTML, CSS, and JavaScript without any frameworks or libraries. This document outlines the architecture, component interactions, and guidelines for implementing future features.
+The Famo-Legacy OmniSphere Chess Arena is a pure vanilla implementation of chess using HTML, CSS, and JavaScript without any frameworks or libraries. This document outlines the architecture, component interactions, and guidelines for implementing future features.
 
 ## Project Structure
 

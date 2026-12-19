@@ -4,8 +4,8 @@
     display: grid;
     grid-template-columns: repeat(8, 1fr);
     grid-template-rows: repeat(8, 1fr);
-    border: 1px solid #000;
-    box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+    border: 2px solid var(--gold-color);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.55), 0 0 12px rgba(232, 137, 36, 0.12);
     position: relative;
     min-height: 0; /* Prevents overflow */
 }
@@ -155,7 +155,7 @@
     position: absolute;
     width: 12%;
     height: 12%;
-    background-color: rgba(70, 130, 180, 0.5); /* Steel Blue - more transparent */
+    background-color: rgba(212, 175, 55, 0.85);
     z-index: 1;
     display: var(--show-last-move); /* Control visibility */
 }

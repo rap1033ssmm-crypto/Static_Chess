@@ -1,5 +1,5 @@
 /**
- * @fileoverview AI opponent for Static Chess
+ * @fileoverview AI opponent for The Famo-Legacy OmniSphere Chess Arena
  * Implements various difficulty levels of computer opponents.
  */
 

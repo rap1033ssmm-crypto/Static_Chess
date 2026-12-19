@@ -1,17 +1,10 @@
-<pre align="center">
-  ███████╗████████╗ █████╗ ████████╗██╗ ██████╗     ██████╗██╗  ██╗███████╗███████╗███████╗
-  ██╔════╝╚══██╔══╝██╔══██╗╚══██╔══╝██║██╔════╝    ██╔════╝██║  ██║██╔════╝██╔════╝██╔════╝
-  ███████╗   ██║   ███████║   ██║   ██║██║         ██║     ███████║█████╗  ███████╗███████╗
-  ╚════██║   ██║   ██╔══██║   ██║   ██║██║         ██║     ██╔══██║██╔══╝  ╚════██║╚════██║
-  ███████║   ██║   ██║  ██║   ██║   ██║╚██████╗    ╚██████╗██║  ██║███████╗███████║███████║
-  ╚══════╝   ╚═╝   ╚═╝  ╚═╝   ╚═╝   ╚═╝ ╚═════╝     ╚═════╝╚═╝  ╚═╝╚══════╝╚══════╝╚══════╝
-</pre>
+<h1 align="center">The Famo-Legacy OmniSphere Chess Arena</h1>
 
 ---
 
 <!-- Center aligned content -->
 <p align="center">
-  <img src="https://images.unsplash.com/photo-1580541832626-2a7131ee809f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTczOTZ8MHwxfHNlYXJjaHw1fHxjaGVzc3xlbnwwfHx8fDE3MTQ2MzY3ODh8MA&ixlib=rb-4.0.3&q=80&w=1080" alt="Static Chess Banner">
+  <img src="https://images.unsplash.com/photo-1580541832626-2a7131ee809f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wzOTczOTZ8MHwxfHNlYXJjaHw1fHxjaGVzc3xlbnwwfHx8fDE3MTQ2MzY3ODh8MA&ixlib=rb-4.0.3&q=80&w=1080" alt="The Famo-Legacy OmniSphere Chess Arena">
 </p>
 
 <p align="center">
@@ -56,9 +49,20 @@
 
 ## Overview
 
-Static Chess is a fully functional chess game playable in a web browser. It is built using pure vanilla JavaScript, HTML, and CSS, with no external frameworks or libraries. The game features standard chess rules, move validation, check/checkmate detection, move history in SAN with basic disambiguation, undo, accessibility improvements, and game state persistence using `localStorage`.
+The Famo-Legacy OmniSphere Chess Arena is a fully functional chess game playable in a web browser. It is built using pure vanilla JavaScript, HTML, and CSS, with no external frameworks or libraries. The game features standard chess rules, move validation, check/checkmate detection, move history in SAN with basic disambiguation, undo, accessibility improvements, and game state persistence using `localStorage`.
 
 It is designed to be simple, lightweight, and easily deployable on static hosting platforms like GitHub Pages.
+
+## Open Arena Multiplayer
+
+Run the real-time arena with Node.js:
+
+```bash
+npm install
+npm start
+```
+
+Open `http://localhost:4173`, enter a shared room code, and use the Join button. The first player is assigned White, the second is assigned Black, and additional visitors are spectators. Share `http://localhost:4173/?room=YOUR-CODE` to invite players.
 
 ---
 

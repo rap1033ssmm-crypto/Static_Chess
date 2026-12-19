@@ -1,5 +1,5 @@
 /**
- * @fileoverview Pawn promotion UI for Static Chess
+ * @fileoverview Pawn promotion UI for The Famo-Legacy OmniSphere Chess Arena
  * Displays a modal dialog allowing players to choose a piece for pawn promotion.
  */
 

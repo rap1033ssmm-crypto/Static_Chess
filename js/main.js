@@ -1,5 +1,5 @@
 /**
- * @fileoverview Main entry point for the Static Chess application.
+ * @fileoverview Main entry point for The Famo-Legacy OmniSphere Chess Arena.
  * Initializes the game and sets up event listeners.
  */
 

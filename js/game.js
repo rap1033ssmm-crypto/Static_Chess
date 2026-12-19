@@ -39,12 +39,16 @@ function initializeGame() {
 
     // Add event listener for reset button
     resetButton.removeEventListener('click', resetGame);
-    resetButton.addEventListener('click', resetGame);
+    resetButton.addEventListener('click', function () {
+        window.resetGame();
+    });
 
     // Add event listener for undo button
     if (undoButton) {
         undoButton.removeEventListener('click', undoLastMove);
-        undoButton.addEventListener('click', undoLastMove);
+        undoButton.addEventListener('click', function () {
+            window.undoLastMove();
+        });
     }
 
     console.log("Game initialized.");
@@ -911,6 +915,8 @@ if (typeof window !== 'undefined') {
     window.generateLegalMovesForPiece = generateLegalMovesForPiece;
     window.findKingInCheck = findKingInCheck;
     window.makeMove = makeMove;
+    window.resetGame = resetGame;
+    window.undoLastMove = undoLastMove;
     // Expose state getters (selectedSquare and possibleMoves are in board.js)
     Object.defineProperty(window, 'boardState', {
         get: function() { return boardState; }

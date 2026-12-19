@@ -1,5 +1,5 @@
 /**
- * @fileoverview Centralized configuration for Static Chess
+ * @fileoverview Centralized configuration for The Famo-Legacy OmniSphere Chess Arena
  * Contains game settings, feature flags, and constants
  */
 
@@ -47,9 +47,9 @@ const CONFIG = {
     
     // Local storage keys
     STORAGE_KEYS: {
-        GAME_STATE: 'staticChess.gameState',
-        SETTINGS: 'staticChess.settings',
-        SAVED_GAMES: 'staticChess.savedGames',
+        GAME_STATE: 'famoLegacyOmniSphere.gameState',
+        SETTINGS: 'famoLegacyOmniSphere.settings',
+        SAVED_GAMES: 'famoLegacyOmniSphere.savedGames',
     },
     
     // Debug mode

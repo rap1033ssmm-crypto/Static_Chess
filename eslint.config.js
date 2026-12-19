@@ -21,6 +21,12 @@ export default [
   },
   // Test files
   {
+    files: ['server.js'],
+    languageOptions: {
+      sourceType: 'module'
+    }
+  },
+  {
     files: ['tests/**/*.js'],
     languageOptions: {
       globals: {

@@ -4,7 +4,7 @@
 
 ## First Public Release
 
-This is the first official release of Static Chess, marking the completion of the public-ready upgrade plan. The project is now fully hardened, tested, and ready for open-source contributions.
+This is the first official release of The Famo-Legacy OmniSphere Chess Arena, marking the completion of the public-ready upgrade plan. The project is now fully hardened, tested, and ready for open-source contributions.
 
 ## What's New
 

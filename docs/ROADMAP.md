@@ -1,6 +1,6 @@
-# Static Chess - Development Roadmap
+# The Famo-Legacy OmniSphere Chess Arena - Development Roadmap
 
-This document outlines the planned enhancements for the Static Chess project, organized by priority and estimated implementation complexity.
+This document outlines planned enhancements for The Famo-Legacy OmniSphere Chess Arena, organized by priority and estimated implementation complexity.
 
 ## Current Status
 

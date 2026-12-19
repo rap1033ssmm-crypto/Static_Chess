@@ -1,15 +1,18 @@
 :root {
     --board-size: min(80vh, 580px); /* Change to use viewport height instead of width for better scaling */
-    --light-square: #f0d9b5;
-    --dark-square: #b58863;
-    --selected-square: rgba(255, 255, 0, 0.3);
-    --possible-move-square: rgba(20, 150, 20, 0.3);
+    --light-square: #e5c56a;
+    --dark-square: #d66b18;
+    --selected-square: rgba(255, 173, 50, 0.55);
+    --possible-move-square: rgba(255, 184, 77, 0.55);
     --check-square: rgba(220, 20, 20, 0.4);
     --info-panel-width: 320px;
-    --main-bg: #1a1a1a;
-    --panel-bg: #282828;
-    --text-color: #e0e0e0;
-    --accent-color: #4c8c8e;
+    --main-bg: #0b0b0b;
+    --panel-bg: #17130f;
+    --text-color: #f7e7b2;
+    --accent-color: #e88924;
+    --gold-color: #d4af37;
+    --gold-light: #f3d97a;
+    --orange-deep: #a94d0a;
     --border-radius: 6px;
     --show-coords: none; /* 'block' to show coordinates, 'none' to hide */
     --show-possible-moves: block; /* Default to show */
@@ -29,7 +32,9 @@ body {
     min-height: 100vh;
     margin: 0;
     padding: 20px;
-    background-color: var(--main-bg);
+    background:
+        radial-gradient(circle at 50% 20%, rgba(232, 137, 36, 0.10), transparent 36rem),
+        linear-gradient(145deg, #050505 0%, var(--main-bg) 65%, #16100a 100%);
     color: var(--text-color);
     box-sizing: border-box;
     overflow-y: auto; /* Add overflow to ensure content is accessible */
@@ -46,10 +51,11 @@ body {
 }
 
 .board-container {
-    background-color: #222;
+    background: linear-gradient(145deg, #17130f, #090909);
     padding: 12px;
     border-radius: 8px;
-    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.55), 0 0 18px rgba(232, 137, 36, 0.08);
     max-height: 90vh; /* Ensure it doesn't exceed viewport height */
     display: flex;
     flex-direction: column;
@@ -68,6 +74,7 @@ body {
     padding: 20px;
     border-radius: var(--border-radius);
     box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(212, 175, 55, 0.22);
     height: fit-content;
     max-height: calc(var(--board-size) + 24px);
     display: flex;
@@ -77,12 +84,63 @@ body {
 .game-info h2 {
     margin-top: 0;
     text-align: center;
-    border-bottom: 1px solid var(--accent-color);
+    border-bottom: 1px solid var(--gold-color);
     padding-bottom: 10px;
-    color: var(--accent-color);
+    color: var(--gold-light);
     font-size: 1.6rem;
     font-weight: 500;
     letter-spacing: 1px;
+}
+
+.arena-panel {
+    margin: 0 0 14px;
+    padding: 10px;
+    border: 1px solid rgba(212, 175, 55, 0.28);
+    border-radius: var(--border-radius);
+    background: rgba(0, 0, 0, 0.18);
+}
+
+.arena-panel label {
+    display: block;
+    margin-bottom: 7px;
+    color: var(--gold-light);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    text-transform: uppercase;
+}
+
+.arena-room-row {
+    display: flex;
+    gap: 8px;
+}
+
+.arena-room-row input {
+    min-width: 0;
+    flex: 1;
+    height: 38px;
+    box-sizing: border-box;
+    border: 1px solid rgba(212, 175, 55, 0.45);
+    border-radius: var(--border-radius);
+    background: #090909;
+    color: var(--text-color);
+    padding: 0 10px;
+    text-transform: uppercase;
+}
+
+#arena-join {
+    border: 1px solid var(--gold-color);
+    border-radius: var(--border-radius);
+    background: var(--accent-color);
+    color: #090909;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.arena-status {
+    margin-top: 8px;
+    color: #c7b889;
+    font-size: 0.78rem;
 }
 
 .move-history {
@@ -145,7 +203,7 @@ body {
 
 /* Style the last move entry differently */
 .move-history li.last-move-entry {
-    background-color: rgba(76, 140, 142, 0.15);
+    background-color: rgba(232, 137, 36, 0.18);
     font-weight: bold;
 }
 
@@ -195,8 +253,9 @@ body {
     padding: 12px;
     font-size: 1.1em;
     cursor: pointer;
-    background-color: var(--accent-color);
-    color: white;
+    background: linear-gradient(135deg, var(--orange-deep), var(--accent-color));
+    color: #fff8df;
+    border: 1px solid var(--gold-color);
     border: none;
     border-radius: var(--border-radius);
     transition: all 0.3s ease;
@@ -205,7 +264,8 @@ body {
 }
 
 #reset-button:hover {
-    background-color: #75b9bb;
+    background: linear-gradient(135deg, var(--accent-color), var(--gold-color));
+    color: #090909;
     transform: translateY(-2px);
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
 }
@@ -317,10 +377,11 @@ body.coords-visible {
 }
 
 .game-title {
-    color: var(--accent-color);
-    font-size: 1.7rem;
-    font-weight: 500;
+    color: var(--gold-light);
+    font-size: clamp(1.05rem, 2.2vw, 1.7rem);
+    font-weight: 700;
     text-align: center;
     margin: 0 0 15px 0;
-    letter-spacing: 1px;
+    letter-spacing: 0.6px;
+    text-shadow: 0 2px 12px rgba(232, 137, 36, 0.25);
 } 

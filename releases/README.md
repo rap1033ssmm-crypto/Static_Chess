@@ -1,6 +1,6 @@
 # Releases Directory
 
-This directory contains release-related files for each version of Static Chess.
+This directory contains release-related files for each version of The Famo-Legacy OmniSphere Chess Arena.
 
 ## File Organization
 
